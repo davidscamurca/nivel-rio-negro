@@ -49238,5 +49238,20 @@
     "data": "2026-12-18",
     "nivel_rio": "17.11",
     "encheu_vazou": "25.0"
+  },
+  {
+    "data": "2026-12-19",
+    "nivel_rio": "17.35",
+    "encheu_vazou": "24.0"
+  },
+  {
+    "data": "2026-12-20",
+    "nivel_rio": "17.57",
+    "encheu_vazou": "22.0"
+  },
+  {
+    "data": "2026-12-21",
+    "nivel_rio": "17.78",
+    "encheu_vazou": "21.0"
   }
 ]
